@@ -1,0 +1,5 @@
+Python refers to both a programming language (with syntax rules for writing what is considered valid Python code) and the interpreter software that reads source code (written in the Python language) and performs its instructions. You can download Windows, macOS, and Linux versions of the Python interpreter for free at https://python.org.
+
+There are several programming languages, each with their strengths and weaknesses. Debating which is best often leads to pointless arguments over matters of opinion. But in my opinion, Python is the best first language to learn if you are new to programming. Python has a gentle learning curve and readable syntax. It doesn’t require learning dense concepts to do simple tasks. And if you want to go further into programming, learning a second language is easier when you first understand Python.
+
+The name Python comes from the surreal British comedy group Monty Python, not from the snake. Python programmers are affectionately called Pythonistas, and both Monty Python and serpentine references usually pepper Python tutorials and documentation.
